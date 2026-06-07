@@ -1,0 +1,16 @@
+{
+  "_comment": "Example spec that tailors templates/resume-template.docx to a Senior PM (Growth) JD. Paths are relative to the repo root; run tailor_resume.ps1 from there, or use absolute paths.",
+  "master": "templates/resume-template.docx",
+  "output": "examples/output/Alex Morgan - Senior PM Growth.docx",
+  "summaryInsertBefore": "EDUCATION",
+  "summary": "Product manager focused on growth and experimentation, turning product data into roadmap decisions across the full lifecycle.",
+  "autofit": true,
+  "replacements": [
+    { "find": "Led product strategy and roadmap for a SaaS analytics platform", "text": "Owned product strategy and roadmap for a SaaS analytics platform serving 2M+ monthly users, with a focus on activation and retention.", "bold": ["activation", "retention"] },
+    { "find": "Launched three major features that increased user activation", "text": "Launched three growth features that increased user activation 25% through rapid experimentation." },
+    { "find": "Analyzed product metrics and ran A/B tests", "text": "Ran A/B tests and funnel analysis in SQL to prioritize the growth roadmap." }
+  ],
+  "skills": [
+    { "label": "Product Management:", "text": " Growth Strategy, Roadmap & Prioritization, Experimentation & A/B Testing, Funnel Analysis, Stakeholder Management, User Research" }
+  ]
+}

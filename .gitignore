@@ -1,0 +1,15 @@
+# Generated outputs
+examples/output/
+
+# Word lock / temp files
+~$*
+*.tmp
+
+# User-created build specs (keep the committed *.example.json and reference/example-spec.json)
+_*.json
+**/_resume_spec.json
+**/_cover_spec.json
+
+# OS noise
+.DS_Store
+Thumbs.db

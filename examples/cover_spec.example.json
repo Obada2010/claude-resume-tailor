@@ -1,0 +1,15 @@
+{
+  "_comment": "Example cover-letter spec. Build with: pwsh scripts/make_cover_letter.ps1 -SpecPath examples/cover_spec.example.json (run from repo root).",
+  "name": "Alex Morgan",
+  "contact": "San Francisco, CA | (555) 010-0123 | alex.morgan@example.com",
+  "date": "January 15, 2026",
+  "recipient": ["Growth Product Team", "Northwind Software"],
+  "salutation": "Dear Hiring Team,",
+  "paragraphs": [
+    "I am applying for the Senior Product Manager, Growth role. As a product manager on a SaaS analytics platform, I own a growth roadmap and ship experiments end to end, which is exactly the work this role describes.",
+    "I prioritize with data. I ran A/B tests and funnel analysis in SQL to decide what to build, and I launched three growth features that increased user activation by 25%. I work closely with engineering and design to turn requirements into shipped releases on schedule.",
+    "What draws me to your team is the chance to own activation and retention for a product I would use myself. I would welcome the chance to discuss how I can help. Thank you for your time and consideration."
+  ],
+  "closing": "Sincerely,",
+  "output": "examples/output/Alex Morgan - Cover Letter.docx"
+}

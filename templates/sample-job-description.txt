@@ -1,0 +1,24 @@
+Senior Product Manager, Growth
+
+About the role
+We're looking for a Senior Product Manager to own our growth roadmap. You'll drive activation,
+retention, and conversion across the product, working closely with engineering, design, and data
+to ship experiments quickly and learn from them.
+
+Responsibilities
+- Own the growth roadmap and prioritize with clear, data-informed decisions.
+- Design and run A/B tests and experiments; analyze funnels to find opportunities.
+- Define requirements and user stories, and partner with engineering and design to deliver.
+- Use product metrics (activation, retention, conversion) to guide the roadmap.
+- Communicate results and recommendations clearly to stakeholders.
+
+Required qualifications
+- 4+ years of product management experience, ideally on a growth or core product team.
+- Strong data literacy: comfortable with SQL, dashboards, and funnel analysis.
+- Experience running A/B tests and experiments end to end.
+- Track record of shipping features that moved activation, retention, or conversion metrics.
+- Clear written and verbal communication; strong problem-solving skills.
+
+Preferred qualifications
+- Experience with SaaS or analytics products.
+- Familiarity with rapid prototyping and lightweight experimentation.
